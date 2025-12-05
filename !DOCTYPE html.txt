@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kravik Ghee – Authentic Vedic Bilona Ghee</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body { font-family:'Poppins', sans-serif; background:#fff7eb; color:#4b3621; margin:0; }
+h1,h2,h3,h4,h5,h6 { font-family:'Lora', serif; }
+.container { max-width:1200px; margin:0 auto; padding:20px; }
+section { padding:40px 20px; text-align:center; }
+
+/* Hero */
+.hero { background:#fdf0c2; padding:60px 20px; }
+.hero h1 { font-size:2.5rem; color:#b56d17; margin:20px 0; }
+.hero p { font-size:1.2rem; }
+
+/* Sections */
+.section-title { font-size:2rem; color:#b56d17; margin-bottom:20px; }
+
+/* Product */
+.product { background:#fdf0c2; padding:40px 20px; border-radius:12px; }
+.product ul { list-style:disc; text-align:left; display:inline-block; }
+
+/* Process */
+.process { background:#fff7eb; padding:40px 20px; border-radius:12px; }
+.process div { background:#fdf0c2; padding:20px; margin:10px 0; border-radius:12px; }
+
+/* Testimonials */
+.testimonial-card { background:#fff; padding:20px; margin:10px; border-radius:12px; display:inline-block; max-width:400px; box-shadow:0 2px 6px rgba(0,0,0,0.2); }
+
+/* Buy Now Button */
+.buy-now a { display:inline-block; padding:15px 25px; background:#e6b800; color:white; font-size:18px; font-family:'Lora', serif; border-radius:12px; text-decoration:none; box-shadow:0 4px 6px rgba(0,0,0,0.2);}
+.buy-now a:hover { background:#d4a200; }
+
+/* Contact */
+.contact p { margin:5px 0; }
+
+@media(max-width:768px){
+    .product ul { text-align:center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+<h1>Pure Vedic Bilona Ghee</h1>
+<p>Authentic, farm-to-home, made the traditional Ayurvedic way</p>
+</section>
+
+<!-- About Us -->
+<section class="container">
+<h2 class="section-title">About Kravik Ghee</h2>
+<p>Kravik Ghee brings you the finest Vedic Bilona Ghee, made using traditional hand-churning methods. Our cows are grass-fed, and every jar reflects the purity and heritage of Indian villages.</p>
+</section>
+
+<!-- Product -->
+<section class="product container">
+<h2 class="section-title">Our Product</h2>
+<ul>
+<li>100% Pure Vedic Bilona Ghee</li>
+<li>Grass-fed A2 Cow Ghee</li>
+<li>Rich in Butyric Acid & Vitamins</li>
+<li>Authentic Ayurvedic taste & aroma</li>
+<li>Available in 500ml, 1L, 2L jars</li>
+</ul>
+</section>
+
+<!-- Bilona Process -->
+<section class="process container">
+<h2 class="section-title">Bilona Process</h2>
+<div>1️⃣ Boiling Milk</div>
+<div>2️⃣ Curd Making</div>
+<div>3️⃣ Hand Churning</div>
+<div>4️⃣ Butter Heating</div>
+<div>5️⃣ Ghee Extraction</div>
+</section>
+
+<!-- Why Choose -->
+<section class="container">
+<h2 class="section-title">Why Choose Kravik Ghee</h2>
+<ul>
+<li>100% Pure & Authentic</li>
+<li>Farm-to-home trust</li>
+<li>Traditional Vedic process</li>
+<li>Premium Quality & Taste</li>
+</ul>
+</section>
+
+<!-- Testimonials -->
+<section class="container">
+<h2 class="section-title">Testimonials</h2>
+<div class="testimonial-card"><p>"Kravik Ghee is pure, aromatic, and reminds me of village ghee from childhood!"</p><strong>- Priya S.</strong></div>
+<div class="testimonial-card"><p>"Best Vedic Bilona Ghee I have ever tried. Rich flavor and healthy."</p><strong>- Rahul K.</strong></div>
+</section>
+
+<!-- Buy Now -->
+<section class="buy-now container">
+<h2 class="section-title">Order Now</h2>
+<a href="https://wa.me/774914148?text=I%20want%20to%20order%20Kravik%20Ghee" target="_blank">Order Now on WhatsApp</a>
+</section>
+
+<!-- Contact -->
+<section class="container contact">
+<h2 class="section-title">Contact Us</h2>
+<p>📞 Phone: +91-98765-43210</p>
+<p>🏠 Address: Village Road, Near Krishi Farm, India</p>
+<p>💬 WhatsApp: +91-98765-43210</p>
+</section>
+
+</body>
+</html>
